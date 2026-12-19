@@ -29,7 +29,7 @@ export const class02PracticePath: PracticePathData = {
                 transliteration: 'ʼanā',
                 meaning: 'I',
                 category: '1st Person · Singular (M / F)',
-                audio: '/audio/msa-class-7/q105.mp3',
+                audio: '/audio/practice/c2/pronouns/i.mp3',
                 example: {
                   sentence: 'أَنَا طَالِبٌ',
                   transliteration: 'ʼAnā ṭālib',
@@ -44,7 +44,7 @@ export const class02PracticePath: PracticePathData = {
                 transliteration: 'ʼanta',
                 meaning: 'You (masculine)',
                 category: '2nd Person · Masculine Singular',
-                audio: '/audio/msa-class-7/q103.mp3',
+                audio: '/audio/practice/c2/pronouns/you_m.mp3',
                 example: {
                   sentence: 'أَنْتَ سَعِيدٌ',
                   transliteration: 'ʼAnta saʻīd',
@@ -59,7 +59,7 @@ export const class02PracticePath: PracticePathData = {
                 transliteration: 'ʼanti',
                 meaning: 'You (feminine)',
                 category: '2nd Person · Feminine Singular',
-                audio: '/audio/msa-class-7/q104.mp3',
+                audio: '/audio/practice/c2/pronouns/you_f.mp3',
                 example: {
                   sentence: 'أَنْتِ سَعِيدَةٌ',
                   transliteration: 'ʼAnti saʻīdah',
@@ -74,7 +74,7 @@ export const class02PracticePath: PracticePathData = {
                 transliteration: 'huwa',
                 meaning: 'He',
                 category: '3rd Person · Masculine Singular',
-                audio: '/audio/msa-class-7/q102.mp3',
+                audio: '/audio/practice/c2/pronouns/he.mp3',
                 example: {
                   sentence: 'هُوَ طَوِيلٌ',
                   transliteration: 'Huwa ṭawīl',
@@ -89,7 +89,7 @@ export const class02PracticePath: PracticePathData = {
                 transliteration: 'hiya',
                 meaning: 'She',
                 category: '3rd Person · Feminine Singular',
-                audio: '/audio/msa-class-7/q101.mp3',
+                audio: '/audio/practice/c2/pronouns/she.mp3',
                 example: {
                   sentence: 'هِيَ طَوِيلَةٌ',
                   transliteration: 'Hiya ṭawīlah',
@@ -110,7 +110,7 @@ export const class02PracticePath: PracticePathData = {
                 transliteration: 'naḥnu',
                 meaning: 'We',
                 category: '1st Person · Plural (M / F)',
-                audio: '/audio/msa-class-7/q106.mp3',
+                audio: '/audio/practice/c2/pronouns/we.mp3',
                 example: {
                   sentence: 'نَحْنُ فِي الصَّفِّ',
                   transliteration: 'Naḥnu fī aṣ-ṣaff',
@@ -125,7 +125,7 @@ export const class02PracticePath: PracticePathData = {
                 transliteration: 'ʼantumā',
                 meaning: 'You two',
                 category: '2nd Person · Dual (M / F)',
-                audio: '/audio/msa-class-7/q107.mp3',
+                audio: '/audio/practice/c2/pronouns/you_two.mp3',
                 example: {
                   sentence: 'أَنْتُمَا طَالِبَانِ',
                   transliteration: 'ʼAntumā ṭālibān',
@@ -139,8 +139,8 @@ export const class02PracticePath: PracticePathData = {
                 name: 'Huma',
                 transliteration: 'humā',
                 meaning: 'They two',
-                category: '3rd Person · Dual (M / F)',
-                audio: '/audio/msa-class-7/q108.mp3',
+                category: '2nd Person · Dual (M / F)',
+                audio: '/audio/practice/c2/pronouns/they_two.mp3',
                 example: {
                   sentence: 'هُمَا طَبِيبَانِ',
                   transliteration: 'Humā ṭabībān',
@@ -155,7 +155,7 @@ export const class02PracticePath: PracticePathData = {
                 transliteration: 'ʼantum',
                 meaning: 'You (masculine plural)',
                 category: '2nd Person · Masculine Plural',
-                audio: '/audio/msa-class-7/q109.mp3',
+                audio: '/audio/practice/c2/pronouns/you_all_m.mp3',
                 example: {
                   sentence: 'أَنْتُمْ سُعَدَاءُ',
                   transliteration: 'ʼAntum suʻadāʼ',
@@ -170,9 +170,9 @@ export const class02PracticePath: PracticePathData = {
                 transliteration: 'ʼantunna',
                 meaning: 'You (feminine plural)',
                 category: '2nd Person · Feminine Plural',
-                audio: '/audio/msa-class-7/q110.mp3',
+                audio: '/audio/practice/c2/pronouns/you_all_f.mp3',
                 example: {
-                  sentence: 'أَنْتُنَّ طَالِبَاتٌ',
+                  sentence: 'أَنْتُنَّ طَالِبَاتٌ',
                   transliteration: 'ʼAntunna ṭālibāt',
                   meaning: 'You all (feminine) are students.',
                   audio: '/audio/msa-class-7/q110.mp3',
@@ -185,7 +185,7 @@ export const class02PracticePath: PracticePathData = {
                 transliteration: 'hum',
                 meaning: 'They (masculine plural)',
                 category: '3rd Person · Masculine Plural',
-                audio: '/audio/msa-class-7/q111.mp3',
+                audio: '/audio/practice/c2/pronouns/they_m.mp3',
                 example: {
                   sentence: 'هُمْ مُعَلِّمُونَ',
                   transliteration: 'Hum muʻallimūn',
@@ -200,9 +200,9 @@ export const class02PracticePath: PracticePathData = {
                 transliteration: 'hunna',
                 meaning: 'They (feminine plural)',
                 category: '3rd Person · Feminine Plural',
-                audio: '/audio/msa-class-7/q112.mp3',
+                audio: '/audio/practice/c2/pronouns/they_f.mp3',
                 example: {
-                  sentence: 'هُنَّ طَبِيبَاتٌ',
+                  sentence: 'هُنَّ طَبِيبَاتٌ',
                   transliteration: 'Hunna ṭabībāt',
                   meaning: 'They (feminine) are doctors.',
                   audio: '/audio/msa-class-7/q112.mp3',
@@ -239,7 +239,7 @@ export const class02PracticePath: PracticePathData = {
             id: 'l2-h1',
             prompt: 'Listen and choose what you heard:',
             promptArabic: 'هِيَ',
-            audioPrompt: '/audio/msa-class-7/q101.mp3',
+            audioPrompt: '/audio/practice/c2/pronouns/she.mp3',
             category: 'listening',
             categoryLabel: 'Listening',
             options: [
@@ -254,7 +254,7 @@ export const class02PracticePath: PracticePathData = {
             id: 'l2-h2',
             prompt: 'Listen and choose what you heard:',
             promptArabic: 'هُوَ',
-            audioPrompt: '/audio/msa-class-7/q102.mp3',
+            audioPrompt: '/audio/practice/c2/pronouns/he.mp3',
             category: 'listening',
             categoryLabel: 'Listening',
             options: [
@@ -269,7 +269,7 @@ export const class02PracticePath: PracticePathData = {
             id: 'l2-h3',
             prompt: 'Listen and choose what you heard:',
             promptArabic: 'أَنْتَ',
-            audioPrompt: '/audio/msa-class-7/q103.mp3',
+            audioPrompt: '/audio/practice/c2/pronouns/you_m.mp3',
             category: 'listening',
             categoryLabel: 'Listening',
             options: [
@@ -284,13 +284,13 @@ export const class02PracticePath: PracticePathData = {
             id: 'l2-h4',
             prompt: 'Listen and choose what you heard:',
             promptArabic: 'أَنْتِ',
-            audioPrompt: '/audio/msa-class-7/q104.mp3',
+            audioPrompt: '/audio/practice/c2/pronouns/you_f.mp3',
             category: 'listening',
             categoryLabel: 'Listening',
             options: [
               { id: 'opt1', label: 'أَنْتَ', isCorrect: false, subtext: 'Anta (You m)' },
               { id: 'opt2', label: 'أَنْتِ', isCorrect: true, subtext: 'Anti (You f)' },
-              { id: 'opt3', label: 'أَنْتُنَّ', isCorrect: false, subtext: 'Antunna (You all f)' },
+              { id: 'opt3', label: 'أَنْتُنَّ', isCorrect: false, subtext: 'Antunna (You all f)' },
               { id: 'opt4', label: 'نَحْنُ', isCorrect: false, subtext: 'Naḥnu (We)' },
             ],
             explanation: 'The audio said «أَنْتِ» (Anti), with a kasra on the tāʼ, indicating feminine "You".',
@@ -299,7 +299,7 @@ export const class02PracticePath: PracticePathData = {
             id: 'l2-h5',
             prompt: 'Listen and choose what you heard:',
             promptArabic: 'أَنَا',
-            audioPrompt: '/audio/msa-class-7/q105.mp3',
+            audioPrompt: '/audio/practice/c2/pronouns/i.mp3',
             category: 'listening',
             categoryLabel: 'Listening',
             options: [
@@ -314,7 +314,7 @@ export const class02PracticePath: PracticePathData = {
             id: 'l2-h6',
             prompt: 'Listen and choose the full sentence you heard:',
             promptArabic: 'هِيَ طَوِيلَةٌ',
-            audioPrompt: '/audio/msa-class-7/q106.mp3',
+            audioPrompt: '/audio/practice/c2/examples/she_is_tall.mp3',
             category: 'listening',
             categoryLabel: 'Listening',
             options: [
@@ -329,7 +329,7 @@ export const class02PracticePath: PracticePathData = {
             id: 'l2-h7',
             prompt: 'Listen and choose the full sentence you heard:',
             promptArabic: 'هُوَ سَعِيدٌ',
-            audioPrompt: '/audio/msa-class-7/q107.mp3',
+            audioPrompt: '/audio/practice/c2/examples/he_is_happy.mp3',
             category: 'listening',
             categoryLabel: 'Listening',
             options: [
@@ -344,7 +344,7 @@ export const class02PracticePath: PracticePathData = {
             id: 'l2-h8',
             prompt: 'Listen and choose the sentence you heard:',
             promptArabic: 'أَنَا طَالِبٌ',
-            audioPrompt: '/audio/msa-class-7/q108.mp3',
+            audioPrompt: '/audio/practice/c2/examples/i_am_a_student.mp3',
             category: 'listening',
             categoryLabel: 'Listening',
             options: [
@@ -359,7 +359,7 @@ export const class02PracticePath: PracticePathData = {
             id: 'l2-h9',
             prompt: 'Listen and choose what you heard:',
             promptArabic: 'هِيَ سَعِيدَةٌ',
-            audioPrompt: '/audio/msa-class-7/q109.mp3',
+            audioPrompt: '/audio/practice/c2/examples/she_is_happy.mp3',
             category: 'listening',
             categoryLabel: 'Listening',
             options: [
@@ -374,12 +374,12 @@ export const class02PracticePath: PracticePathData = {
             id: 'l2-h10',
             prompt: 'Listen and choose what you heard:',
             promptArabic: 'هُمْ مُعَلِّمُونَ',
-            audioPrompt: '/audio/msa-class-7/q110.mp3',
+            audioPrompt: '/audio/practice/c2/examples/they_are_teachers.mp3',
             category: 'listening',
             categoryLabel: 'Listening',
             options: [
-              { id: 'opt1', label: 'هُمْ مُعَلِّمُونَ', isCorrect: true, subtext: 'They are teachers (m)' },
-              { id: 'opt2', label: 'هُنَّ مُعَلِّمَاتٌ', isCorrect: false, subtext: 'They are teachers (f)' },
+              { id: 'opt1', label: 'هُمْ مُعَلِّمُونَ', isCorrect: true, subtext: 'They are teachers (m)' },
+              { id: 'opt2', label: 'هُنَّ مُعَلِّمَاتٌ', isCorrect: false, subtext: 'They are teachers (f)' },
               { id: 'opt3', label: 'هُوَ مُعَلِّمٌ', isCorrect: false, subtext: 'He is a teacher' },
               { id: 'opt4', label: 'هُمَا مُعَلِّمَانِ', isCorrect: false, subtext: 'They two are teachers' },
             ],
@@ -498,7 +498,7 @@ export const class02PracticePath: PracticePathData = {
             id: 'fc-8',
             prompt: 'Listen to the audio and select the sentence you hear:',
             promptArabic: 'هُوَ طَوِيلٌ',
-            audioPrompt: '/audio/msa-class-7/q111.mp3',
+            audioPrompt: '/audio/practice/c2/examples/he_is_tall.mp3',
             category: 'listening',
             categoryLabel: 'Listening Comprehension',
             options: [
@@ -513,12 +513,12 @@ export const class02PracticePath: PracticePathData = {
             id: 'fc-9',
             prompt: 'Listen to the audio and select the pronoun you hear:',
             promptArabic: 'أَنْتُمْ',
-            audioPrompt: '/audio/msa-class-7/q112.mp3',
+            audioPrompt: '/audio/practice/c2/pronouns/you_all_m.mp3',
             category: 'listening',
             categoryLabel: 'Listening Comprehension',
             options: [
               { id: 'fc-9-a', label: 'أَنْتُمْ', isCorrect: true, subtext: 'Antum (You all m)' },
-              { id: 'fc-9-b', label: 'أَنْتُنَّ', isCorrect: false, subtext: 'Antunna (You all f)' },
+              { id: 'fc-9-b', label: 'أَنْتُنَّ', isCorrect: false, subtext: 'Antunna (You all f)' },
               { id: 'fc-9-c', label: 'أَنْتُمَا', isCorrect: false, subtext: 'Antumā (You two)' },
               { id: 'fc-9-d', label: 'أَنْتَ', isCorrect: false, subtext: 'Anta (You m)' },
             ],
